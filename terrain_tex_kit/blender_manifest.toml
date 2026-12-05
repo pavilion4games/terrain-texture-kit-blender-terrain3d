@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "terrain_tex_kit"
+version = "2.0.0"
+name = "Terrain Texture Kit"
+tagline = "Pack downloaded PBR ground textures for Godot's Terrain3D"
+maintainer = "pavilion4games"
+type = "add-on"
+website = "https://github.com/pavilion4games/terrain-texture-kit-blender-terrain3d"
+
+tags = ["Material", "Import-Export"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read texture files, write packed Terrain3D textures"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.*", "*.blend", "*.blend1", "*.png", "*.jpg", "*.exr", "*.dds"]
